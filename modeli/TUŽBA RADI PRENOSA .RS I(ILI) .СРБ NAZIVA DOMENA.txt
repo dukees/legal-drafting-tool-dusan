@@ -1,0 +1,100 @@
+ 
+TUŽBA RADI PRENOSA .RS I(ILI) .СРБ NAZIVA DOMENA
+
+ 
+
+PRIVREDNA KOMORA SRBIJE
+Komisija za rešavanje sporova povodom registracije nacionalnih internet domena
+Resavska 15, 11000 Beograd
+
+ 
+
+TUŽILAC: __________________________________________________________________________
+(navesti podatke o tužiocu)
+
+REGISTRANT (TUŽENI): __________________________________________________________________________
+(navesti podatke o licu protiv koga je usmeren tužbeni zahtev, a koje je aktuelni registrant, tj. lice koje je registrovalo sporni naziv domena. Ti podaci se mogu dobiti upitom putem Whois servisa na RNIDS veb sajtu, na internet adresi: www.rnids.rs)
+
+Radi: prenosa .rs i(ili) .срб naziva domena (tužba se dostavlja u jednom štampanom primerku i u elektronskom obliku na elektronsku adresu Komisije)
+
+Prilozi:
+
+- Spisak sa imenima tri arbitra sa liste arbitara
+
+ 
+
+- Dokaz o uplati registracionih troškova na ime vođenja postupka pred Komisijom
+
+ 
+
+- _______________ (drugi prilozi)
+
+TUŽBA
+
+Saglasno Pravilniku o postupku za rešavanje sporova povodom registracije naziva nacionalnih internet domena (dalje: Pravilnik), ustanovljena je nadležnost Komisije za rešavanje sporova povodom registracije naziva nacionalnih internet domena (dalje: Komisija). Registrant je radnjom registracije predmetnog naziva domena, u skladu sa Opštim uslovima o registraciji naziva nacionalnih internet domena, prihvatio nadležnost Komisije, dok tužilac prihvata nadležnost Komisije podnošenjem ove tužbe.
+
+Predmet spora je naziv domena _______________ (navesti sporni naziv domena, npr. primer.rs i/ili primer.срб).
+
+Predmetni naziv domena je registrovan od strane registranta dana __________ godine.
+
+DOKAZ: odštampana stranica Whois upita sa veb stranice Fondacije "Registar nacionalnog internet domena Srbije" (dalje: RNIDS) (ili potvrda o podacima registranta dobijena od strane RNIDS-a, kada podaci sa Whois upita nisu dovoljni za pokretanje spora).
+
+Tužilac je poznata kompanija na globalnom nivou (ili na nivou Srbije ili EU) i titular je (čuvenog) žiga _______________ (navesti koji je žig u pitanju), koji koristi u svom poslovanju. Predmetni žig je registrovan pred _______________ (navesti naziv institucije pred kojom je registrovan predmetni žig).
+
+DOKAZ: Kopija izvoda iz baze registrovanih žigova (navesti naziv institucije pred kojom je registrovan predmetni žig), broj __________, registrovan dana __________ godine, za klase __________.
+
+__________________________________________________________________________
+(obrazložiti ispunjenost uslova za prenos ili prestanak registracije naziva domena, u vezi sa čl. 22. do 24. Pravilnika, odnosno: 1. da je naziv domena istovetan predmetu tužiočevog žiga, ili mu je sličan u meri da može stvoriti zabunu i dovesti u zabludu učesnike u prometu; 2. da registrant nema pravo ili legitiman interes da koristi sporni naziv domena; 3. da je registrant naziv domena registrovao i koristio protivno načelu savesnosti, poštenja i dobrih poslovnih običaja.)
+
+Registrovani naziv domena je identičan predmetu tužiočevog žiga (ili sličan u meri da može stvoriti zabunu i dovesti u zabludu učesnike u prometu).
+
+Naime, prilikom pretrage putem internet pretraživača, učesnici u prometu mogu da budu dovedeni u zabludu dobijenim rezultatima pretrage. Kada se kao zahtev za pretragu navede naziv zaštićenog žiga tužioca, navedenog u ovoj tužbi, kao neki od rezultata dobijaju se i nazivi domena registranta koji se osporavaju ovom tužbom. Time, se učesnici u prometu dovode u zabludu, a tužiocu narušava poslovni ugled i nanosi značajna šteta.
+
+DOKAZ:
+
+1. Odštampana stranica internet pretraživača sa dobijenim rezultatima pretrage prema nazivu zaštićenog žiga tužioca;
+
+ 
+
+2. Odštampana veb stranica internet prezentacije registranta (putem koje se nude proizvodi i usluge kojim se dovode u zabludu učesnici u prometu u pogledu porekla).
+
+Registrant nema pravo niti legitiman interes da koristi naziv domena, niti ga je tužilac ovlastio da koristi njegov žig. Pre bilo kakvog saznanja o pokretanju tužbe, registrant nije koristio nacionalni internet domen u komercijalne svrhe, saglasno dobrim poslovnim običajima, načelima savesnosti i poštenja, niti je pre podizanja tužbe već bio poznat široj javnosti kao titular tog naziva internet domena, a nije ni koristio naziv domena isključivo u nekomercijalne svrhe, bez ikakve namere da potrošače i druge učesnike u prometu dovede u zabludu u pogledu porekla označenih roba ili usluga, a u kontekstu bitne sličnosti ili istovetnosti sa predmetom tužiočevog žiga.
+
+Registrant je naziv internet domena registrovao i koristio protivno načelu savesnosti, poštenja i dobrih poslovnih običaja, propisanom u članu 23. Pravilnika:
+
+__________________________________________________________________________
+(obrazložiti u čemu se ogleda postupanje registranta, a koje se može okarakterisati kao korišćenje naziva domena protivno načelu savesnosti, poštenja i dobrih poslovnih običaja. Na primer, to može biti pisana ponuda registranta, kojom zahteva naknadu za prenos naziva domena na tužioca u iznosu koji premašuje troškove registracije naziva domena, što je u nastavku dato kao primer.). Registrant je nakon obraćanja tužioca nedvosmisleno odbio da izvrši prenos registracije na tužioca uz naknadu nužnih troškova. Nasuprot tome, registrant je ponudio da izvrši prenos registracije naziva domena uz naknadu koja iznosi (recimo 10.000 evra), što predstavlja višestruko veći iznos od nužnih troškova registracije naziva domena. Tužilac smatra ovaj iznos neprihvatljivim, te da je registrant sporni naziv internet domena registrovao i koristio protivno načelu savesnosti, poštenja i dobrih poslovnih običaja, u cilju njegove preprodaje titularu zaštićenog žiga, kao i onemogućavanja tužioca da koristi naziv domena koji odgovara njegovom zakonom zaštićenom žigu.
+
+DOKAZ: _______________ (npr. prepiska tužioca i registranta u pogledu prenosa naziva domena iz koje se vidi iznos koji je registrant zahtevao radi prenosa registracije)
+
+Imajući u vidu gore navedeno, a na osnovu iznetih činjenica, da:
+
+- je naziv domena istovetan predmetu tužiočevog žiga/ sličan u meri da može stvoriti zabunu i dovesti u zabludu učesnike u prometu;
+
+- registrant nema pravo ili legitiman interes da koristi sporni naziv domena;
+
+- je registrant naziv domena registrovao i koristio protivno načelu savesnosti, poštenja i dobrih poslovnih običaja,
+
+tužilac predlaže da arbitražno veće razmotri navedeno i po sprovedenom postupku donese sledeću:
+
+ODLUKU
+
+Usvaja se tužbeni zahtev radi prenosa/ brisanja naziva .rs i/ili .срб naziva domena po tužbi tužioca _______________, prema registrantu _______________, radi prenosa/ brisanja naziva domena _______________ (primer.rs i/ili primer.срб) registrovanih kod RNIDS-a.
+
+Ovlašćuje se RNIDS da, u skladu sa članom 31. Pravilnika izvrši prenos/brisanje (ukoliko je prenos u pitanju, navesti sa registranta _______________ na tužioca _______________) naziva domena _______________ (primer.rs i/ili primer.срб).
+
+ 
+
+U _______________ dana __________ godine
+
+ 
+
+TUŽILAC
+
+ 
+
+ 
+
+_______________
+
+(NAPOMENA: Tužba takođe može biti podneta i radi brisanja naziva domena, bez prenosa. Ovo rešenje postoji i zadržano je kako tužilac ne bi bio prinuđen da vodi spor radi prenosa registracije, već mu je ostavljena mogućnost i da zahteva samo brisanje. Iako Pravilnik, kao i veliki deo uporedne prakse, dozvoljava takvu tužbu, efikasnost tužbe radi brisanja je veoma ograničena. Naziv domena, nakon što bude obrisan, postaje slobodan za registraciju, te je zamisliva situacija da isti bude opet registrovan, čak i od istog registranta.)

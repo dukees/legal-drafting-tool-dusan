@@ -1,0 +1,119 @@
+ 
+
+TUŽBA ZA NAKNADU ŠTETE ZBOG POVREDE POSLOVNE TAJNE
+
+ 
+_______________ SUDU U _______________
+
+(NAPOMENA: stvarna i mesna nadležnost suda zavisi od toga ko su stranke i kolika je vrednost spora)
+
+ 
+
+TUŽILAC: DOO _______________ iz _______________ matični broj _______________ PIB _______________ ul. _______________ br. _____ koga zastupa _______________
+
+TUŽENI: Preduzetnik _______________ iz _______________ matični broj _______________ PIB _______________ ul. _______________ br. _____
+
+ 
+
+Radi: naknade štete zbog povrede poslovne tajne
+Vrednost spora: __________ dinara
+
+ 
+
+(NAPOMENA: U radnjama povrede poslovne tajne najčešće učestvuje više lica. Na primer, jedno od njih je neovlašćeno otkrilo poslovnu tajnu drugom licu, dok je to drugo lice iskoristilo poslovnu tajnu u komercijalne svrhe, stvarajući tako dobit za sebe. Bez obzira na to što su ta lica preduzimala različite radnje, šteta koja je nastala proističe iz njihovih radnji zbog čega ona za štetu odgovaraju solidarno. Međutim, moguće je da se radnja prouzrokovanja štete vezuje i za samo jedno lice. U ovom modelu prikazana je upravo ta jednostavnija situacija u kojoj se pojavljuje samo jedno lice kao štetnik, odnosno lice odgovorno za naknadu štete.)
+
+ 
+
+TUŽBA
+
+u _____ primeraka sa _____ priloga
+
+I
+
+Tužilac je privredno društvo koje se u smislu člana 2. stav 1. tačka 2) Zakona o zaštiti poslovne tajne ("Sl. glasnik RS", br. _______________ - dalje: Zakon) smatra držaocem poslovne tajne. Reč je o informacijama koje se smatraju poslovnom tajnom, i to: ______________________________ (opisati informacije - poslovnu tajnu na koju se odnosi tužba. Na ovom mestu informacije ne moraju biti opisane tako da sam opis otkriva poslovnu tajnu, već treba objasniti na šta se odnose, čemu služe i slično).
+
+Navedene informacije smatraju se poslovnom tajnom u smislu člana 2. stav 1. tačka 1) navedenog zakona jer zadovoljavaju propisane uslove, i to:
+
+1. Predmetne informacije predstavljaju tajnu jer nisu u celini ili u pogledu strukture i skupa njihovih sastavnih delova opšte poznate ili lako dostupne licima koja u okviru svojih aktivnosti uobičajeno dolaze u kontakt sa takvom vrstom informacija. Ove informacije nalaze se u dokumentima: ______________________________ koji nisu dostupni svim licima, koje se zbog ______________________________ smatraju poslovnom tajnom. (objasniti iz čega se može utvrditi da je ovaj uslov zadovoljen).
+
+2. Ove informacije imaju komercijalnu vrednost i zbog toga se čuvaju kao tajna. ______________________________ (objasniti u čemu se sastoji komercijalna vrednost informacija, tj. na koji način se one mogu iskoristiti na tržištu tako da se zahvaljujući njima stvara ili povećava prihod / profit / zarada).
+
+3. Tužilac je preduzeo razumne mere kako bi očuvao tajnost ovih informacija, tako što je ______________________________ (opisati mere koje je preduzeo tužilac u cilju očuvanja tajnosti informacija, navođenjem lica koje je bilo zaduženo za njihovo čuvanje, radnji čuvanja i slično).
+
+DOKAZ:
+
+1. ______________________________
+
+ 
+
+2. ______________________________
+
+ 
+
+3. ______________________________ (navesti dokaze iz kojih se može utvrditi tačnost prethodnih navoda)
+
+II
+
+Tuženi je učinio povredu poslovne tajne u smislu člana 4. stav 2. tačka 3) Zakona tako što je prekršio ugovornu obavezu kojom se ograničava njeno korišćenje. Tužilac i tuženi su bili u ugovornom odnosu po osnovu koga je tuženi bio angažovan da za potrebe tužioca proizvodi ______________________________. Tužilac je te proizvode dalje ugrađivao u finalne proizvode ______________________________ koje prodaje na tržištu. Da bi ovi proizvodi zadovoljavali standarde kvaliteta tužioca, tužilac je tuženom morao da dâ informacije koje predstavljaju poslovnu tajnu, a koje se odnose na tehnologiju proizvodnje navedenih proizvoda. Tim ugovorom predviđeno je i da tuženi može da koristi ove informacije (tehnologiju) samo za vreme dok je na snazi pomenuti ugovor, tj. dok proizvodi ove proizvode za potrebe tužioca. Nakon toga, ugovor predviđa da tuženi nema pravo da koristi ova znanja (tehnologiju) u proizvodnji tih proizvoda, bilo da ih proizvodi radi prodaje na tržištu ili za potrebe nekog trećeg lica.
+
+Navedeni ugovor prestao je da važi dana __________ po osnovu _______________ (npr. isteka ugovorenog roka važenja; sporazumnog raskida i sl.). Nakon prestanka važenja ugovora, tuženi nije imao pravo da u proizvodnji proizvoda _______________ koristi tehnologiju tužioca koja mu je poverena kao poslovna tajna, ali je on ipak to učinio.
+
+Prema saznanju tužioca, tuženi je oko _____ meseci proizvodio navedeni proizvod koristeći pomenutu tehnologiju i za to vreme je proizveo oko _____ komada ovih proizvoda koje je prodao za iznos od oko __________ dinara. Prodaja je izvršena privrednim subjektima koji se i sami bave proizvodnjom proizvoda kao i tužilac i proizvode koje su kupili od tuženog su ugrađivali u svoje finalne proizvode, kao što je to činio i tužilac za vreme dok je bio u ugovornom odnosu sa tuženim.
+
+Tuženi je povredio poslovnu tajnu tužioca tako što je nastavio sa korišćenjem informacija koje predstavljaju poslovu tajnu i nakon prestanka ugovora koji mu je davao pravo da ih koristi. Prodajom proizvoda koji su dobijeni korišćenjem znanja koja predstavljaju poslovnu tajnu tužioca trećim licima koja su ih ugrađivala u svoje finalne proizvode, smanjena je prodaja takvih finalnih proizvoda tužioca. Sve dok tuženi nije prodavao navedene proizvode trećim licima - privrednim subjektima, tužilac je redovno mesečno prodavao oko _____ komada finalnih proizvoda u ukupnoj vrednosti od oko __________ dinara, pri čemu je čista zarada tužioca iznosila oko __________ dinara mesečno. Nakon što je tuženi otpočeo sa neovlašćenom prodajom, promet tih proizvoda tužioca se smanjio za oko __________ dinara mesečno.
+
+Saznavši za okolnost da tuženi neovlašćeno i dalje koristi poslovnu tajnu tužioca, tužilac ga je upozorio na to da čini nedozvoljene radnje i zahtevao da prestane sa time. Tuženi je zaista i prestao sa navedenim nedozvoljenim radnjama, ali je zbog povrede poslovne tajne i smanjenog prometa finalnih proizvoda tužilac u periodu od _____ meseci trpeo štetu. Šteta se sastoji u izgubljenoj dobiti.
+
+Ova dobit bi sigurno nastupila u periodu od __________ do __________ kada su se na tržištu prodavali proizvodi drugih proizvođača u koje su bili ugrađeni proizvodi tuženog dobijeni korišćenjem informacija koje predstavljaju poslovnu tajnu tužioca, jer u periodu od par godina pre ovog događaja tužilac je imao ujednačenu prodaju proizvoda, i to po oko _____ komada mesečno. Prodaja tužioca se smanjila samo u periodu u kome su se prodavali proizvodi drugih proizvođača kojima je tuženi nedozvoljeno prodavao navedene proizvode, i sada je ponovo na nivou pre opisanih događaja. Zbog toga tužilac može da opredeli visinu štete koja se sastoji u izgubljenoj dobiti u periodu od __________ do __________. U ovom periodu tužilac je prodao manje za oko _____ komada mesečno, a neto dobit koju je zbog toga izgubio iznosi __________ dinara mesečno, odnosno __________ dinara ukupno. To je iznos štete koji tužilac potražuje od tuženog.
+
+DOKAZ:
+
+1. Ugovor ______________________________
+
+ 
+
+2. Veštačenje ______________________________
+
+ 
+
+3. ______________________________ (navesti dokaze iz kojih se mogu utvrditi činjenice koje su navedene)
+
+III
+
+Tužilac će prezentirati tokom postupka po ovoj tužbi i dokumentaciju koja sadrži informacije koje predstavljaju poslovnu tajnu. Iako je tuženi ovlašćeno došao do tih informacija i počeo da ih primenjuje u proizvodnji, one su još uvek nepoznate drugim proizvođačima i ne bi trebalo da im postanu poznate. Reč je o znanjima i iskustvima (know-how) koja nisu zaštićena registracijom kod nadležnog organa i koja, nakon saznanja, mogu biti primenjena u proizvodnji. Zbog toga tužilac predlaže da sud u ovom postupku obezbedi očuvanje tajnosti u odnosu na određene podatke, informacije, odnosno dokumente. Prilikom prezentiranja dokumentacije i saopštavanja ovih informacija i prezentacije dokumenata tužilac će naglasiti da je reč o informacijama koje predstavljaju poslovnu tajnu kako bi se u odnosu na njih postupalo na odgovarajući način.
+
+U cilju očuvanja tajnosti informacija koje predstavljaju poslovnu tajnu tužilac, u skladu sa članom 19. Zakona, predlaže da sud donese rešenje kojim se:
+
+1. Isključuje javnost iz celog sudskog postupka u ovoj pravnoj stvari;
+
+2. Broj lica koja imaju pravo na pristup dokumentima koji sadrže informacije koje se smatraju poslovnom tajnom, koji će biti posebnom odlukom suda označeni, ograniči na stranke i zastupnike stranaka u ovom postupku, kao i na veštake i svedoke ali samo u delu koji je nužan za davanje nalaza i mišljenja veštaka, odnosno saslušanje svedoka;
+
+3. Zabranjuje da se delovi sudske odluke koji sadrže poslovnu tajnu učine dostupnim licima koja nisu lica iz prethodne tačke.
+
+IV
+
+Na osnovu onoga što je navedeno u referatu tužbe tužilac smatra da je učinjena povreda navedene poslovne tajne tužioca što je tužiocu prouzrokovalo štetu za koju je odgovoran tuženi. Zbog toga traži da sud naloži tuženom da tužiocu naknadi štetu koju on trpi po osnovu izgubljene dobiti, te predlaže da sud nakon izvođenja dokaza i zaključenja glavne rasprave donese sledeću
+
+PRESUDU
+
+I. UTVRĐUJE SE da je tuženi preduzetnik _______________ iz _______________ matični broj _______________ PIB _______________ povredio poslovnu tajnu, tužioca DOO _______________ iz _______________ matični broj _______________ PIB _______________ kojom se obezbeđuje bolji kvalitet proizvoda _______________ i uštede prilikom proizvodnje, ______________________________ (opisati poslovnu tajnu bez navođenja detalja koji bi i sami bili suština poslovne tajne) tako što je nastavio da je neovlašćen koristi, i nakon prestanka ugovora koji ga je ovlašćivao na njeno korišćenje, proizvodeći proizvode ______________________ i prodajući ih trećim licima - privrednim subjektima koji su ih ugrađivali u svoje finalne proizvode.
+
+II. NALAŽE SE tuženom da tužiocu naknadi štetu koja je nastala po osnovu izgubljene dobiti u vrednosti u periodu od __________ do __________ u ukupnom iznosu od __________ u roku od 15 dana od dana pravnosnažnosti presude pod pretnjom prinudnog izvršenja.
+
+III. NALAŽE SE tuženom da uništi sva dokumenta i druge nosače informacija, odnosno obriše sa čvrstih diskova ili drugih memorijskih skladišta sve informacije koje sadrže poslovnu tajnu tužioca opisanu u stavu I izreke presude, te mu se zabranjuje da ove informacije učini dostupnim bilo kom licu, kao i da proizvodi proizvode koristeći ove informacije, sve u roku od 15 dana od dana pravnosnažnosti presude pod pretnjom prinudnog izvršenja.
+
+IV. NALAŽE SE tuženom da tužiocu naknadi troškove postupka koji će biti opredeljeni prilikom zaključenja glavne rasprave u roku od 15 dana od dana pravnosnažnosti presude pod pretnjom prinudnog izvršenja.
+
+ 
+
+ 
+
+ 
+
+TUŽILAC
+
+ 
+
+ 
+
+_______________
